@@ -1,4 +1,4 @@
-# Tere! 👋 Mina olen [Natalia]
+# Tere! 👋 Mina olen Natalia
  
 ## 🎯 Andmeanalüütiku Karjääri Algus
  
