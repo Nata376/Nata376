@@ -51,4 +51,4 @@ Andmeanalüütik SQL-i, Pythoni ja Power BI kogemusega, kes on spetsialiseerunud
 ## 🎓 Haridus
 - **Data Analytics Career Accelerator (DACA)** | Ettevõtluskeskus OÜ (2026)
   * *10-nädalane intensiivprogramm: SQL, Python, Power BI, automatiseerimine, andmetaristu.*
-- **Kõrgharidus / Bakalaureusekraad** | Ülikool
+
